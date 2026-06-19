@@ -244,7 +244,7 @@ describe("adapter skill snapshots", () => {
       expect.objectContaining({
         key: requiredEntry.key,
         state: "configured",
-        origin: "agentforge_required",
+        origin: "paperclip_required",
         required: true,
         detail: "Mounted on next run.",
       }),
@@ -344,7 +344,7 @@ describe("adapter skill snapshots", () => {
       key: requiredEntry.key,
       state: "installed",
       managed: true,
-      origin: "agentforge_required",
+      origin: "paperclip_required",
     }));
     expect(snapshot.entries).toContainEqual(expect.objectContaining({
       key: optionalEntry.key,

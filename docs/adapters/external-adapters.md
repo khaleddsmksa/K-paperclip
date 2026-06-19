@@ -37,7 +37,7 @@ my-adapter/
 
 ```json
 {
-  "name": "my-agentforge-adapter",
+  "name": "my-paperclip-adapter",
   "version": "1.0.0",
   "type": "module",
   "license": "MIT",
@@ -261,13 +261,13 @@ Check levels:
 
 ```sh
 # Via the AgentForge UI
-# Settings → Adapters → Install from npm → "my-agentforge-adapter"
+# Settings → Adapters → Install from npm → "my-paperclip-adapter"
 
 # Or via API
 curl -X POST http://localhost:3102/api/adapters \
   -H "Authorization: Bearer <token>" \
   -H "Content-Type: application/json" \
-  -d '{"packageName": "my-agentforge-adapter"}'
+  -d '{"packageName": "my-paperclip-adapter"}'
 ```
 
 ### From local directory
@@ -288,7 +288,7 @@ For development, you can also edit `~/.agentforge/adapter-plugins.json` directly
 ```json
 [
   {
-    "packageName": "my-agentforge-adapter",
+    "packageName": "my-paperclip-adapter",
     "localPath": "/home/user/my-adapter",
     "type": "my_adapter",
     "installedAt": "2026-03-30T12:00:00.000Z"

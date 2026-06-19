@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packageName": "@agentforge/teams-catalog",
   "packageVersion": "0.1.0",
-  "generatedAt": "2026-06-04T18:03:41.262Z",
+  "generatedAt": "2026-06-19T01:15:44.994Z",
   "teams": [
     {
       "id": "agentforge:bundled:company-defaults:core-exec-team",
@@ -96,26 +96,26 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2144,
-          "sha256": "4ab4f57f147e89a56a6753755d7ef142d91741b3c0159f2e53fb333cd2779eaf"
+          "sizeBytes": 2143,
+          "sha256": "caed1ef1a4e67ac77982d090dd3bf1573a3c44ec0d253e3316731293777fc272"
         },
         {
           "path": "agents/ceo/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 2492,
-          "sha256": "50f580c51807762265f09c6fe7bf32d7701d64caeb30595bfd577b2f5087c21b"
+          "sizeBytes": 2495,
+          "sha256": "6db9cd73fdb86095799881f99de0d23fd9da8157cc4369c7f7cf20d60f67c68e"
         },
         {
           "path": "agents/cto/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1449,
-          "sha256": "596e2e9fe08d7368b3b0cfe72c2635ea80444d92a2c0414157bfb0a17773fcaf"
+          "sizeBytes": 1450,
+          "sha256": "0c8fe2e9c158bf5e2ae86c947f488361652d0a07346ed615874500a9d57b9807"
         },
         {
           "path": "agents/qa/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1307,
-          "sha256": "2a139b88b4b98516048395c569c1bc74fd31cdc2da65db410e9779b8d92c0343"
+          "sizeBytes": 1308,
+          "sha256": "8a1ff13c6576f90e3f1f70981163a406c918793a2c78416b0eb9a628e1dec3ee"
         },
         {
           "path": "projects/first-project/PROJECT.md",
@@ -132,7 +132,7 @@
       ],
       "trustLevel": "markdown_only",
       "compatibility": "compatible",
-      "contentHash": "sha256:0f20e9d56124c1dc90a1e4b128fabd863538bcc935117220f719d9620f7c89f1"
+      "contentHash": "sha256:15c8606bcb2d6c9ffcb6c33d57b5a0ae3188d6bacd2e988cfed8b27f37f6a098"
     },
     {
       "id": "agentforge:bundled:product:product-design",
@@ -212,14 +212,14 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2074,
-          "sha256": "205be8d3ef6c1f5e73729207913c387eee4cc9379191c3ce6d943fcf9ca2545d"
+          "sizeBytes": 2072,
+          "sha256": "fe1a192b60db61c8ae4cf84fed2acde007d505a1a13b5f3f10b24eac08285e93"
         },
         {
           "path": "agents/ux-designer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 2136,
-          "sha256": "f5a4b5696d8249e9f9d808a4373c2a1e6b07faa463e72f83fd9d5bed98d2022f"
+          "sizeBytes": 2137,
+          "sha256": "a174d20ae1adbcb0001194c9772cccdfb8709f158244e9ddb8b5e79610e3e2c5"
         },
         {
           "path": "projects/product-design/PROJECT.md",
@@ -236,7 +236,7 @@
       ],
       "trustLevel": "markdown_only",
       "compatibility": "compatible",
-      "contentHash": "sha256:15a04b36f31d4c9a391bb499c92e91fedfcc237cfa6c3d41ea3ddb441bc85c5b"
+      "contentHash": "sha256:28b36fc9db91b88ff3cde12a103c060324430dac066e7c6807ac06f2e7ce50a5"
     },
     {
       "id": "agentforge:bundled:software-development:product-engineering",
@@ -331,32 +331,32 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2583,
-          "sha256": "7204eeef78a48714dd3f82b82e171a4039adc6325e91a6bdf51a442105ee33b0"
+          "sizeBytes": 2580,
+          "sha256": "0d14b4e6c75c8e5f3d5431fe9ae8240c58c5b97faa93f70c795a8ff1bfc8611b"
         },
         {
           "path": ".agentforge.yaml",
           "kind": "extension",
-          "sizeBytes": 81,
-          "sha256": "54babf05ba130ec54a143abf01581d99c0ac2936fd0d929bf0e0edd00e29d861"
+          "sizeBytes": 82,
+          "sha256": "4e8a6fd7ba5c9a3a61a33eb80bf486ea7af10358f83e74b31adaf2a7409a7651"
         },
         {
           "path": "agents/cto/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1499,
-          "sha256": "0a1a73ec9e5008056bca0a26325131ded2fcf4c4680a5014ba1e13400b32c173"
+          "sizeBytes": 1500,
+          "sha256": "d259ed215c8af946fcbcfe54f2313af90ab29540fcad7baaefe42c9e36ea8207"
         },
         {
           "path": "agents/qa/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1223,
-          "sha256": "2d5738f831aa772befa3471c844a0c9e611584be668e3ec82580ca9e92dc13fc"
+          "sizeBytes": 1224,
+          "sha256": "ee50250f917ec8f50c588b795ea6dbd22dd50d0d8187fa2cb36395be9c19ce14"
         },
         {
           "path": "agents/senior-coder/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1413,
-          "sha256": "b61071518755d9e584c099ae2082c7a78448d09586093ee91393082fe10872b5"
+          "sizeBytes": 1414,
+          "sha256": "6da7017d6fbc3ac1930517091ef60a783692d3fc12241d7c8a26d6e710e897b1"
         },
         {
           "path": "projects/product-engineering/PROJECT.md",
@@ -373,7 +373,7 @@
       ],
       "trustLevel": "assets",
       "compatibility": "compatible",
-      "contentHash": "sha256:74ddeaeb11805835a4a67fc4530b048ab7f8aa1dc7d2b80acea139a933d158d3"
+      "contentHash": "sha256:ae008a20aef4436337f35581daf411a5cc9f9b9bbab763f7057e0d3ce4c56d65"
     },
     {
       "id": "agentforge:optional:content:content-machine",
@@ -431,8 +431,8 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 1032,
-          "sha256": "f7c272c8b0c183fc840d49eb4851b7cdd1a30a5aa8d6415d215110f3238f6f13"
+          "sizeBytes": 1031,
+          "sha256": "414b4acc7d6b1c76ae33e192b5ba0b85828cd111895c30ce26eb68e091fcb189"
         },
         {
           "path": "agents/content-lead/AGENTS.md",
@@ -461,7 +461,7 @@
       ],
       "trustLevel": "markdown_only",
       "compatibility": "compatible",
-      "contentHash": "sha256:06822cec5f2b6910cb37ba0ebd5e04ed5c7e34f77225564ddddc2470779cdaa6"
+      "contentHash": "sha256:bf967aefb84835ae1c0b724b796d61a807eac0d96b35ac8835091f62aaf539af"
     }
   ]
 }

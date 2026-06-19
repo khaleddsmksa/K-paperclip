@@ -63,8 +63,17 @@ export function privateHostnameGuard(opts: {
     bindHost: opts.bindHost,
   });
 
+  // Wildcard: allow any hostname when "*" is present in the allow list.
+  // Useful behind a trusted reverse proxy / sandbox tunnel.
+  const allowAny = allowSet.has("*");
+
   return (req, res, next) => {
     const hostname = extractHostname(req);
+
+    if (allowAny) {
+      next();
+      return;
+    }
     const wantsJson = req.path.startsWith("/api") || req.accepts(["json", "html", "text"]) === "json";
 
     if (!hostname) {

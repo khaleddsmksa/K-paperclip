@@ -1,6 +1,6 @@
 import type { UIAdapterModule } from "../types";
-import { parseHermesStdoutLine } from "hermes-agentforge-adapter/ui";
-import { buildHermesConfig } from "hermes-agentforge-adapter/ui";
+import { parseHermesStdoutLine } from "hermes-paperclip-adapter/ui";
+import { buildHermesConfig } from "hermes-paperclip-adapter/ui";
 import { SchemaConfigFields } from "../schema-config-fields";
 
 export const hermesLocalUIAdapter: UIAdapterModule = {

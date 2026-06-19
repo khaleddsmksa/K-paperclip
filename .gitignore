@@ -60,3 +60,8 @@ tests/release-smoke/playwright-report/
 .superpowers/
 .claude/worktrees/
 .herenow
+
+# AgentForge local runtime
+.env
+ecosystem.config.cjs
+.agentforge/

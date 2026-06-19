@@ -475,7 +475,7 @@ export function AdapterManager() {
                     <Label htmlFor="adapterPackageName">Package Name</Label>
                     <Input
                       id="adapterPackageName"
-                      placeholder="my-agentforge-adapter"
+                      placeholder="my-paperclip-adapter"
                       value={installPackage}
                       onChange={(e) => setInstallPackage(e.target.value)}
                     />

@@ -2,42 +2,8 @@
   "schemaVersion": 1,
   "packageName": "@agentforge/skills-catalog",
   "packageVersion": "0.3.1",
-  "generatedAt": "2026-06-04T19:57:14.020Z",
+  "generatedAt": "2026-06-19T01:16:52.125Z",
   "skills": [
-    {
-      "id": "agentforge:bundled:docs:doc-maintenance",
-      "key": "agentforge/bundled/docs/doc-maintenance",
-      "kind": "bundled",
-      "category": "docs",
-      "slug": "doc-maintenance",
-      "name": "doc-maintenance",
-      "description": "Keep project docs aligned with recent code and feature changes — detect drift, update affected pages, and add release-relevant notes without rewriting unchanged sections.",
-      "path": "catalog/bundled/docs/doc-maintenance",
-      "entrypoint": "SKILL.md",
-      "trustLevel": "markdown_only",
-      "compatibility": "compatible",
-      "defaultInstall": false,
-      "recommendedForRoles": [
-        "engineer",
-        "product",
-        "devrel"
-      ],
-      "requires": [],
-      "tags": [
-        "docs",
-        "documentation",
-        "release-notes"
-      ],
-      "files": [
-        {
-          "path": "SKILL.md",
-          "kind": "skill",
-          "sizeBytes": 4478,
-          "sha256": "fb0353386c5e5e5e13bcbb3233f044e3dccecf371f429d6328f26c26d7cb6169"
-        }
-      ],
-      "contentHash": "sha256:2e02299210fd17c1fe1867b4ee8c144a11b6fe1fe481f83b8268cfbaaf10f9aa"
-    },
     {
       "id": "agentforge:bundled:agentforge-operations:issue-triage",
       "key": "agentforge/bundled/agentforge-operations/issue-triage",
@@ -67,11 +33,11 @@
         {
           "path": "SKILL.md",
           "kind": "skill",
-          "sizeBytes": 4042,
-          "sha256": "df5bdc8bf5e017b7ba5f70a4b5323fad51d0c323278f386580f26cf43ad09160"
+          "sizeBytes": 4044,
+          "sha256": "324657395e6a6f63ddcbf268bf0110be4ba44fea9793ae4dd6e0e95421777dc4"
         }
       ],
-      "contentHash": "sha256:88dc13560371fb364963782cb4f6eeb4090fcde92ee3774479428ed6b90e11c1"
+      "contentHash": "sha256:b1d1155265b097c5f4215a5aa4f1732b9099043f7850c6498bc9e54f9f994b1b"
     },
     {
       "id": "agentforge:bundled:agentforge-operations:task-planning",
@@ -102,11 +68,45 @@
         {
           "path": "SKILL.md",
           "kind": "skill",
-          "sizeBytes": 4649,
-          "sha256": "2ff61e12dfaa4cf8cc548529fd176f55f1b1f5292ff9dd3eb2cb331417ab5e4e"
+          "sizeBytes": 4654,
+          "sha256": "df83e9eb05f064dfe2305098b38db91131663ae853f7cf325f5756c0f8b87935"
         }
       ],
-      "contentHash": "sha256:4fb46a4bcefad4fd46fae48c433ee497112509a8e19fb8a7745ead44d219b498"
+      "contentHash": "sha256:51471774651198a7180f3ffb973ee700ef4bc25922093b4149be59e8c99d4960"
+    },
+    {
+      "id": "agentforge:bundled:docs:doc-maintenance",
+      "key": "agentforge/bundled/docs/doc-maintenance",
+      "kind": "bundled",
+      "category": "docs",
+      "slug": "doc-maintenance",
+      "name": "doc-maintenance",
+      "description": "Keep project docs aligned with recent code and feature changes — detect drift, update affected pages, and add release-relevant notes without rewriting unchanged sections.",
+      "path": "catalog/bundled/docs/doc-maintenance",
+      "entrypoint": "SKILL.md",
+      "trustLevel": "markdown_only",
+      "compatibility": "compatible",
+      "defaultInstall": false,
+      "recommendedForRoles": [
+        "engineer",
+        "product",
+        "devrel"
+      ],
+      "requires": [],
+      "tags": [
+        "docs",
+        "documentation",
+        "release-notes"
+      ],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 4477,
+          "sha256": "92aa5221f5aa5d5293b1a9a334a771788e4105b97e6cc517db651347eed60475"
+        }
+      ],
+      "contentHash": "sha256:c6d677079a73f480db0f2b0d9fae3c71e2693844eebef815669642956c58521f"
     },
     {
       "id": "agentforge:bundled:product:wireframe",
@@ -138,8 +138,8 @@
         {
           "path": "SKILL.md",
           "kind": "skill",
-          "sizeBytes": 11887,
-          "sha256": "a910d038d8cdd13615b82f44a2195b781ebccf01c49f9c58babd43b0701fe644"
+          "sizeBytes": 11886,
+          "sha256": "8aaeddab2a234130917453f7d39bce6a09a9b93ff5218eefed04c6505a9e9701"
         },
         {
           "path": "assets/site-template.html",
@@ -178,7 +178,7 @@
           "sha256": "017260d2216859d57e5fa869e0efc6b88c7ed4d8a8a4f5af04fe89a3ef2445bd"
         }
       ],
-      "contentHash": "sha256:0bd9a9fdc656d529e3f97c00cd504dcf72d3a4fecb8b0504ca2fe3e00d63287f"
+      "contentHash": "sha256:1aea32ea2a4e688fb11fbcc48822c2b2709b94c26150ff6a093e189f71fe40ce"
     },
     {
       "id": "agentforge:bundled:quality:qa-acceptance",
@@ -209,11 +209,11 @@
         {
           "path": "SKILL.md",
           "kind": "skill",
-          "sizeBytes": 3861,
-          "sha256": "c631b437ab26d104af6cdb963d8f679a9341439041b3cb3ec8835f4ff551b378"
+          "sizeBytes": 3860,
+          "sha256": "cf2c550e81c51cf29cf2514f303829f591c608848b6efe6a54e59dafe9d88c68"
         }
       ],
-      "contentHash": "sha256:32372dacaf62e93454b9855968c4eec96456ba78b509f450b3dfaa48e31ef356"
+      "contentHash": "sha256:9602f99ea3d2d1f1ccd8b650ff5ae9e802805508c207ffa4027a88d898db2a4a"
     },
     {
       "id": "agentforge:bundled:software-development:github-pr-workflow",
@@ -242,11 +242,11 @@
         {
           "path": "SKILL.md",
           "kind": "skill",
-          "sizeBytes": 3970,
-          "sha256": "f498ec4ebb1779dea37adeb1db8a8b22316282798e35ee02e2fc5ff627d7e261"
+          "sizeBytes": 3969,
+          "sha256": "a1808dc6c8a9b46a799f1981c4efa627519117fce0cd673b72a9de062494d361"
         }
       ],
-      "contentHash": "sha256:90f278c89aa0711be150c1cd2456ca25620d02f36995b113ca9837d756a37f6c"
+      "contentHash": "sha256:e8ce92d414e77095d4a7bc854aa25ae056c64e78fa97c9248e8ed51004ace2fd"
     },
     {
       "id": "agentforge:optional:browser:agent-browser",
@@ -277,11 +277,11 @@
         {
           "path": "SKILL.md",
           "kind": "skill",
-          "sizeBytes": 5133,
-          "sha256": "362f7b9d02297782bc6f0c093f495b8a0304a75bcf4b42e5c280a42b1f757b7d"
+          "sizeBytes": 5132,
+          "sha256": "609d986a6e55f58fd7986d9b02c63b1b5b8e10f888a16871014fdd7b9d91281a"
         }
       ],
-      "contentHash": "sha256:eabb2c9f7b5e1a27ebb1e05a711d61433a266478154cd671a685e99e67aadea2"
+      "contentHash": "sha256:16afcdea65f4b42173e5453002952d3cd2dc95932f4b98d8aed0b4188f52b7de"
     },
     {
       "id": "agentforge:optional:content:release-announcement",
@@ -312,11 +312,11 @@
         {
           "path": "SKILL.md",
           "kind": "skill",
-          "sizeBytes": 4416,
-          "sha256": "062810ac34e9edc89efa701fec2eee60f16949d1944cc2cae49803cb91e8cbf4"
+          "sizeBytes": 4415,
+          "sha256": "4fc957882a8b1c8822a9dde36c3321de1d68c0f1c69ee9758ee0892b2287db03"
         }
       ],
-      "contentHash": "sha256:f22a9ed696e6614c6db2757a149f48b3295e81f78c27d065d9cb164cf4f8a9bd"
+      "contentHash": "sha256:50d531f3b1e2cd1cc04e30e7b6b84bf29a261b7fb037143f840a41330a6dc8d9"
     },
     {
       "id": "agentforge:optional:product:design-critique",
@@ -347,11 +347,11 @@
         {
           "path": "SKILL.md",
           "kind": "skill",
-          "sizeBytes": 4851,
-          "sha256": "022e619baf6cc25725946279cb8052d22af090dd6cd6dc8c20f17867f71a5d8e"
+          "sizeBytes": 4850,
+          "sha256": "6d636df951c4a20e2b47f8c8c8267645445d884a13adb110aea8f352d2dd55dc"
         }
       ],
-      "contentHash": "sha256:429f94df398a0697042b5bbe4755b1ff1a230aa5f41d99118ad37493ac65d21c"
+      "contentHash": "sha256:0001cf7c67fc2140ede1311c9554d80130961afbfda63f0c2c9b1ed362ba763e"
     },
     {
       "id": "agentforge:optional:research:last30days",

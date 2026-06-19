@@ -206,7 +206,7 @@ function buildManagedSkillOrigin(entry: { required?: boolean }): Pick<
 > {
   if (entry.required) {
     return {
-      origin: "agentforge_required",
+      origin: "paperclip_required",
       originLabel: "Required by AgentForge",
       readOnly: false,
     };

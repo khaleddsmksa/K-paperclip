@@ -97,7 +97,7 @@ import {
   Link2,
   Lock,
   ExternalLink,
-  AgentForge,
+  Paperclip,
   Pause,
   Pencil,
   Pin,
@@ -220,7 +220,7 @@ function sourceMeta(sourceBadge: CompanySkillSourceBadge, sourceLabel: string | 
     case "local":
       return { icon: Folder, label: sourceLabel ?? "Folder", managedLabel: "Folder managed" };
     case "agentforge":
-      return { icon: AgentForge, label: sourceLabel ?? "AgentForge", managedLabel: "AgentForge managed" };
+      return { icon: Paperclip, label: sourceLabel ?? "AgentForge", managedLabel: "AgentForge managed" };
     default:
       return { icon: Boxes, label: sourceLabel ?? "Catalog", managedLabel: "Catalog managed" };
   }
