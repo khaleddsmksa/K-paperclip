@@ -1,0 +1,147 @@
+[
+  {
+    "dir": "packages/adapter-utils",
+    "name": "@agentforge/adapter-utils",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/acpx-local",
+    "name": "@agentforge/adapter-acpx-local",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/claude-local",
+    "name": "@agentforge/adapter-claude-local",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/codex-local",
+    "name": "@agentforge/adapter-codex-local",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/cursor-cloud",
+    "name": "@agentforge/adapter-cursor-cloud",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/cursor-local",
+    "name": "@agentforge/adapter-cursor-local",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/gemini-local",
+    "name": "@agentforge/adapter-gemini-local",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/grok-local",
+    "name": "@agentforge/adapter-grok-local",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/opencode-local",
+    "name": "@agentforge/adapter-opencode-local",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/pi-local",
+    "name": "@agentforge/adapter-pi-local",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/adapters/openclaw-gateway",
+    "name": "@agentforge/adapter-openclaw-gateway",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/shared",
+    "name": "@agentforge/shared",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/skills-catalog",
+    "name": "@agentforge/skills-catalog",
+    "publishFromCi": false
+  },
+  {
+    "dir": "packages/teams-catalog",
+    "name": "@agentforge/teams-catalog",
+    "publishFromCi": false
+  },
+  {
+    "dir": "packages/db",
+    "name": "@agentforge/db",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/sdk",
+    "name": "@agentforge/plugin-sdk",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/plugin-workspace-diff",
+    "name": "@agentforge/plugin-workspace-diff",
+    "publishFromCi": false
+  },
+  {
+    "dir": "server",
+    "name": "@agentforge/server",
+    "publishFromCi": true
+  },
+  {
+    "dir": "cli",
+    "name": "agentforge",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/mcp-server",
+    "name": "@agentforge/mcp-server",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/create-agentforge-plugin",
+    "name": "@agentforge/create-agentforge-plugin",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/sandbox-providers/cloudflare",
+    "name": "@agentforge/plugin-cloudflare-sandbox",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/sandbox-providers/daytona",
+    "name": "@agentforge/plugin-daytona",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/sandbox-providers/exe-dev",
+    "name": "@agentforge/plugin-exe-dev",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/sandbox-providers/e2b",
+    "name": "@agentforge/plugin-e2b",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/sandbox-providers/modal",
+    "name": "@agentforge/plugin-modal",
+    "publishFromCi": true
+  },
+  {
+    "dir": "packages/plugins/sandbox-providers/kubernetes",
+    "name": "@agentforge/plugin-kubernetes",
+    "publishFromCi": false
+  },
+  {
+    "dir": "packages/plugins/sandbox-providers/novita",
+    "name": "@agentforge/plugin-novita-sandbox",
+    "publishFromCi": false
+  },
+  {
+    "dir": "ui",
+    "name": "@agentforge/ui",
+    "publishFromCi": true
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "name": "agentforge",
+  "version": "0.3.1",
+  "description": "AgentForge CLI — orchestrate AI agent teams to run a business",
+  "type": "module",
+  "bin": {
+    "agentforge": "./dist/index.js"
+  },
+  "keywords": [
+    "agentforge",
+    "ai",
+    "agents",
+    "orchestration",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentforge/agentforge",
+    "directory": "cli"
+  },
+  "homepage": "https://github.com/agentforge/agentforge",
+  "bugs": {
+    "url": "https://github.com/agentforge/agentforge/issues"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "node --input-type=module -e \"import esbuild from 'esbuild'; import config from './esbuild.config.mjs'; await esbuild.build(config);\" && chmod +x dist/index.js",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.10.0",
+    "@agentforge/adapter-acpx-local": "workspace:*",
+    "@agentforge/adapter-claude-local": "workspace:*",
+    "@agentforge/adapter-codex-local": "workspace:*",
+    "@agentforge/adapter-cursor-cloud": "workspace:*",
+    "@agentforge/adapter-cursor-local": "workspace:*",
+    "@agentforge/adapter-gemini-local": "workspace:*",
+    "@agentforge/adapter-grok-local": "workspace:*",
+    "@agentforge/adapter-opencode-local": "workspace:*",
+    "@agentforge/adapter-pi-local": "workspace:*",
+    "@agentforge/adapter-openclaw-gateway": "workspace:*",
+    "@agentforge/adapter-utils": "workspace:*",
+    "@agentforge/db": "workspace:*",
+    "@agentforge/server": "workspace:*",
+    "@agentforge/shared": "workspace:*",
+    "drizzle-orm": "0.45.2",
+    "dotenv": "^17.0.1",
+    "commander": "^13.1.0",
+    "embedded-postgres": "^18.1.0-beta.16",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.21",
+    "tsx": "^4.22.4",
+    "typescript": "^5.7.3"
+  }
+}

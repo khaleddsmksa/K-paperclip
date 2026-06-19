@@ -1,0 +1,18 @@
+services:
+  agentforge:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    ports:
+      - "${AGENTFORGE_PORT:-3100}:3100"
+    environment:
+      HOST: "0.0.0.0"
+      AGENTFORGE_HOME: "/agentforge"
+      OPENAI_API_KEY: "${OPENAI_API_KEY:-}"
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY:-}"
+      AGENTFORGE_DEPLOYMENT_MODE: "authenticated"
+      AGENTFORGE_DEPLOYMENT_EXPOSURE: "private"
+      AGENTFORGE_PUBLIC_URL: "${AGENTFORGE_PUBLIC_URL:-http://localhost:3100}"
+      BETTER_AUTH_SECRET: "${BETTER_AUTH_SECRET:?BETTER_AUTH_SECRET must be set}"
+    volumes:
+      - "${AGENTFORGE_DATA_DIR:-../data/docker-agentforge}:/agentforge"

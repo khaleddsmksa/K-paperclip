@@ -1,0 +1,51 @@
+{
+  "name": "@agentforge/create-agentforge-plugin",
+  "version": "0.1.0",
+  "license": "MIT",
+  "homepage": "https://github.com/agentforge/agentforge",
+  "bugs": {
+    "url": "https://github.com/agentforge/agentforge/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentforge/agentforge",
+    "directory": "packages/plugins/create-agentforge-plugin"
+  },
+  "type": "module",
+  "bin": {
+    "create-agentforge-plugin": "./dist/bin.js"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "publishConfig": {
+    "access": "public",
+    "bin": {
+      "create-agentforge-plugin": "./dist/bin.js"
+    },
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js"
+      }
+    },
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "test": "pnpm -w exec vitest run --root packages/plugins/create-agentforge-plugin --config vitest.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@agentforge/plugin-sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.21",
+    "typescript": "^5.7.3"
+  }
+}
